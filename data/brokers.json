@@ -6793,25 +6793,6 @@
   "default_enabled": true
  },
  {
-  "slug": "dd-gabriele-altpeter-internet-marketing-services",
-  "name": "Gabriele Altpeter, Internet Marketing-Services",
-  "email": "datenschutz@gabriele-altpeter.info",
-  "website": "https://gabriele-altpeter.info",
-  "privacy_url": "https://gabriele-altpeter.info/privacy.html",
-  "source": "datarequests",
-  "jurisdiction": "eu",
-  "categories": [
-   "ads",
-   "entertainment"
-  ],
-  "countries": [
-   "all"
-  ],
-  "method": "email",
-  "address": "Schreinerweg 6\n38126 Braunschweig\nDeutschland",
-  "default_enabled": true
- },
- {
   "slug": "dd-gameforge",
   "name": "Gameforge AG",
   "email": "datenschutz@gameforge.com",
@@ -7934,7 +7915,7 @@
    "de"
   ],
   "method": "email",
-  "address": "Augustinusstraße 11B\n50226 Frechen\nDeutschland",
+  "address": "Augustinusstraße 9 d\n50226 Frechen\nDeutschland",
   "default_enabled": false
  },
  {
@@ -11155,24 +11136,6 @@
   "default_enabled": true
  },
  {
-  "slug": "dd-next14",
-  "name": "Next14 S.r.l.",
-  "email": "dpo@next14.com",
-  "website": "https://next14.com",
-  "privacy_url": "https://next14.com/informativa-privacy/",
-  "source": "datarequests",
-  "jurisdiction": "eu",
-  "categories": [
-   "ads"
-  ],
-  "countries": [
-   "all"
-  ],
-  "method": "email",
-  "address": "Via Tortona n. 37\n20144 Milano\nItaly",
-  "default_enabled": true
- },
- {
   "slug": "dd-adroll",
   "name": "NextRoll Limited",
   "email": "support@nextroll.com",
@@ -12771,7 +12734,7 @@
    "de"
   ],
   "method": "email",
-  "address": "Josef-Haumann-Str. 7a\n44866 Bochum\nDeutschland",
+  "address": "Sophie-Opel-Str. 17\n44803 Bochum\nDeutschland",
   "default_enabled": false
  },
  {
